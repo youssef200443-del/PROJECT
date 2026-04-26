@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: black;
+}
+
+.logo {
+    width: 100px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+.cars {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.cars img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 10px;
+}
+.info {
+    background-color: #222;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.info h2, .info h3 {
+    color: #00bcd4;
+}
+
+.info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info ul li {
+    padding: 8px;
+    border-bottom: 1px solid #444;
+}
